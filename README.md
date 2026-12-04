@@ -85,9 +85,8 @@ Di sini saya menyimpan proyek kuliah, percobaan model, dan aplikasi yang saya ke
 
 ## Aktivitas di GitHub
 
-<img src="https://raw.githubusercontent.com/habibiputrar/habibiputrar/generated/github-stats.svg" alt="Statistik repository publik, kontribusi yang terlihat di kalender, dan hari aktif Habibi dari data GitHub" width="100%">
+<img src="https://raw.githubusercontent.com/habibiputrar/habibiputrar/refs/heads/generated/github-stats.svg?v=2" alt="Statistik repository publik, kontribusi yang terlihat di kalender, dan hari aktif Habibi dari data GitHub" width="100%">
 
-<img src="https://raw.githubusercontent.com/habibiputrar/habibiputrar/generated/contributions.svg" alt="Kalender kontribusi publik GitHub dengan animasi orbit" width="100%">
+<img src="https://raw.githubusercontent.com/habibiputrar/habibiputrar/refs/heads/generated/contributions.svg?v=2" alt="Kalender kontribusi publik GitHub dengan animasi orbit" width="100%">
 
 <sub>Statistik diperbarui setiap hari dari data dan kalender kontribusi publik GitHub. Waktu pembaruan tercantum pada gambar.</sub>
-
