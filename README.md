@@ -3,6 +3,10 @@
 <p align="center">
   <a href="https://hxputra.ifportofolio.com"><img src="./assets/portfolio.svg" alt="Portfolio HPR Works" height="34"></a>
   &nbsp;
+  <a href="https://www.linkedin.com/in/habibi-putra-r-41941031b/"><img src="./assets/linkedin.svg" alt="LinkedIn Habibi Putra Rizqullah" height="34"></a>
+  &nbsp;
+  <a href="https://www.instagram.com/hxpverse/"><img src="./assets/instagram.svg" alt="Instagram hxpverse" height="34"></a>
+  &nbsp;
   <a href="https://hxputra.ifportofolio.com/blog"><img src="./assets/blog.svg" alt="Catatan dan artikel" height="34"></a>
   &nbsp;
   <a href="https://hxputra.ifportofolio.com/about"><img src="./assets/about.svg" alt="Tentang saya" height="34"></a>
@@ -21,6 +25,7 @@ Di sini saya menyimpan proyek kuliah, percobaan model, dan aplikasi yang saya ke
 <p>
   <img src="./assets/badges/python.svg" alt="Python">
   <img src="./assets/badges/tensorflow.svg" alt="TensorFlow">
+  <img src="./assets/badges/pytorch.svg" alt="PyTorch">
   <img src="./assets/badges/scikitlearn.svg" alt="scikit-learn">
   <img src="./assets/badges/pandas.svg" alt="pandas">
   <img src="./assets/badges/streamlit.svg" alt="Streamlit">
