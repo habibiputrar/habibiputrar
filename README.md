@@ -1,26 +1,26 @@
-<img src="./assets/banner.svg" alt="Habibi Putra Rizqullah, Informatics student at Universitas Andalas. Data, AI, web, and mobile." width="100%">
+<img src="./assets/banner.svg" alt="Habibi Putra Rizqullah, Informatics student at Universitas Andalas. Data science, AI, web, and mobile development." width="100%">
 
 <p align="center">
-  <a href="https://hxputra.ifportofolio.com"><img src="./assets/portfolio.svg" alt="Portfolio HPR Works" height="34"></a>
+  <a href="https://hxputra.ifportofolio.com"><img src="./assets/portfolio.svg" alt="HPR Works Portfolio" height="34"></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/habibi-putra-r-41941031b/"><img src="./assets/linkedin.svg" alt="LinkedIn Habibi Putra Rizqullah" height="34"></a>
+  <a href="https://www.linkedin.com/in/habibi-putra-r-41941031b/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="34"></a>
   &nbsp;
-  <a href="https://www.instagram.com/hxpverse/"><img src="./assets/instagram.svg" alt="Instagram hxpverse" height="34"></a>
+  <a href="https://www.instagram.com/hxpverse/"><img src="./assets/instagram.svg" alt="Instagram" height="34"></a>
   &nbsp;
-  <a href="https://hxputra.ifportofolio.com/blog"><img src="./assets/blog.svg" alt="Catatan dan artikel" height="34"></a>
+  <a href="https://hxputra.ifportofolio.com/blog"><img src="./assets/blog.svg" alt="Notes and Blog" height="34"></a>
   &nbsp;
-  <a href="https://hxputra.ifportofolio.com/about"><img src="./assets/about.svg" alt="Tentang saya" height="34"></a>
+  <a href="https://hxputra.ifportofolio.com/about"><img src="./assets/about.svg" alt="About Me" height="34"></a>
 </p>
 
-### Hi, saya Habibi.
+### Hi, I'm Habibi.
 
-Mahasiswa Informatika di **Universitas Andalas**, berbasis di Padang, Indonesia. Saya sedang mendalami **Data Science dan Artificial Intelligence**, sambil mengerjakan proyek web dan aplikasi Flutter.
+I'm an **Informatics student at Universitas Andalas**, based in Padang, Indonesia. My work spans **data science, artificial intelligence, web development, and Flutter applications**. I build projects to explore how data and software can solve practical problems.
 
-Di sini saya menyimpan proyek kuliah, percobaan model, dan aplikasi yang saya kembangkan. Catatan pengerjaannya juga saya tulis di [HPR Works](https://hxputra.ifportofolio.com).
+This profile brings together my academic projects, machine learning experiments, and application development work. I document project decisions and development notes on [HPR Works](https://hxputra.ifportofolio.com).
 
-## Teknologi yang saya gunakan
+## Technology Stack
 
-**Data & AI**
+**Data Science & AI**
 
 <p>
   <img src="./assets/badges/python.svg" alt="Python">
@@ -31,7 +31,7 @@ Di sini saya menyimpan proyek kuliah, percobaan model, dan aplikasi yang saya ke
   <img src="./assets/badges/streamlit.svg" alt="Streamlit">
 </p>
 
-**Web**
+**Web Development**
 
 <p>
   <img src="./assets/badges/typescript.svg" alt="TypeScript">
@@ -41,7 +41,7 @@ Di sini saya menyimpan proyek kuliah, percobaan model, dan aplikasi yang saya ke
   <img src="./assets/badges/laravel.svg" alt="Laravel">
 </p>
 
-**Mobile & tools**
+**Mobile Development & Tools**
 
 <p>
   <img src="./assets/badges/flutter.svg" alt="Flutter">
@@ -51,47 +51,47 @@ Di sini saya menyimpan proyek kuliah, percobaan model, dan aplikasi yang saya ke
   <img src="./assets/badges/git.svg" alt="Git">
 </p>
 
-## Proyek pilihan
+## Selected Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/habibiputrar/2411531001_KelasA_AppMob_ResepKu">ResepKu</a></h3>
-      <p>Aplikasi resep dengan REST API, favorit lokal, catatan pribadi, dan login Firebase.</p>
+      <p>A Flutter recipe application featuring REST API integration, locally saved favorites, personal notes, and Firebase authentication.</p>
       <p><code>Flutter</code> <code>Dart</code> <code>SQLite</code> <code>Firebase</code></p>
-      <a href="https://github.com/habibiputrar/2411531001_KelasA_AppMob_ResepKu/releases/tag/praktikum-10-v1.0.0">Unduh APK Android ↗</a>
+      <a href="https://github.com/habibiputrar/2411531001_KelasA_AppMob_ResepKu/releases/tag/praktikum-10-v1.0.0">Download Android APK ↗</a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/habibiputrar/saranah-insights">SARANAH Insights</a></h3>
-      <p>Dashboard interaktif untuk menganalisis penjualan dan operasional restoran dari dataset simulasi.</p>
+      <p>An interactive dashboard for exploring restaurant sales and operations using a simulated dataset.</p>
       <p><code>Python</code> <code>Streamlit</code> <code>pandas</code> <code>Plotly</code></p>
-      <a href="https://github.com/habibiputrar/saranah-insights">Lihat project ↗</a>
+      <a href="https://github.com/habibiputrar/saranah-insights">Explore the project ↗</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/habibiputrar/DL-Prediksi-Resiko-Kredit">Prediksi Risiko Kredit</a></h3>
-      <p>Eksperimen klasifikasi gagal bayar kredit, membandingkan DNN, regularisasi Dropout, dan XGBoost.</p>
+      <h3><a href="https://github.com/habibiputrar/DL-Prediksi-Resiko-Kredit">Credit Default Risk Prediction</a></h3>
+      <p>A credit default classification study comparing deep neural networks, Dropout regularization, and XGBoost.</p>
       <p><code>TensorFlow</code> <code>scikit-learn</code> <code>XGBoost</code></p>
-      <a href="https://github.com/habibiputrar/DL-Prediksi-Resiko-Kredit">Notebook & hasil eksperimen ↗</a>
+      <a href="https://github.com/habibiputrar/DL-Prediksi-Resiko-Kredit">View notebooks and results ↗</a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/habibiputrar/Festika">FESTIKA UNAND</a></h3>
-      <p>Demo website kompetisi dan pendaftaran dengan alur peserta, panitia, dan admin menggunakan data contoh.</p>
+      <p>A competition and registration website prototype with participant, organizer, and administrator workflows, demonstrated using sample data.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>React</code></p>
-      <a href="https://festikademo.netlify.app/">Coba demo ↗</a>
+      <a href="https://festikademo.netlify.app/">Explore the demo ↗</a>
     </td>
   </tr>
 </table>
 
-## Pencapaian
+## Recognition
 
-**Semifinalis Hackathon GDG on Campus ITB, 2026.** Bersama tim Pichai Worshippers, saya mengajukan **TutorKita**, konsep kopilot bimbingan belajar kalkulus pada tema *Smarter Campus and Learning*.
+**Semifinalist, GDG on Campus ITB Hackathon 2026.** As part of **Pichai Worshippers**, I contributed to **TutorKita**, a calculus tutoring copilot concept developed for the *Smarter Campus and Learning* theme.
 
-## Aktivitas di GitHub
+## GitHub Activity
 
-<img src="https://raw.githubusercontent.com/habibiputrar/habibiputrar/refs/heads/generated/github-stats.svg?v=2" alt="Statistik repository publik, kontribusi yang terlihat di kalender, dan hari aktif Habibi dari data GitHub" width="100%">
+<img src="https://raw.githubusercontent.com/habibiputrar/habibiputrar/refs/heads/generated/github-stats.svg?v=2" alt="Public repository statistics, visible contributions, and active days from GitHub data" width="100%">
 
-<img src="https://raw.githubusercontent.com/habibiputrar/habibiputrar/refs/heads/generated/contributions.svg?v=2" alt="Kalender kontribusi publik GitHub dengan animasi orbit" width="100%">
+<img src="https://raw.githubusercontent.com/habibiputrar/habibiputrar/refs/heads/generated/contributions.svg?v=2" alt="Public GitHub contribution calendar with an orbit animation" width="100%">
 
-<sub>Statistik diperbarui setiap hari dari data dan kalender kontribusi publik GitHub. Waktu pembaruan tercantum pada gambar.</sub>
+<sub>Updated daily using public GitHub data and the contribution calendar. Each graphic displays its latest update time.</sub>
