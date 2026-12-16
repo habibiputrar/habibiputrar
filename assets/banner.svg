@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc" style="--oai-browser-agent-cursor-opacity: 0;">
 <title id="title">Habibi Putra Rizqullah — HPR Works</title>
 <desc id="desc">Informatics student at Universitas Andalas. Web, mobile, and data projects. Padang, Indonesia.</desc>
-<defs><clipPath id="edge"><rect width="1200" height="340" rx="16"/></clipPath><style>text{font-family:'Segoe UI',Arial,sans-serif}.mono{font-family:Consolas,'Courier New',monospace}</style></defs>
+<defs><clipPath id="edge"><rect width="1200" height="340" rx="16"/></clipPath><style>text{font-family:'Segoe UI',Arial,sans-serif}.mono{font-family:Consolas,'Courier New',monospace}@keyframes sweep{from{transform:translateX(-220px)}to{transform:translateX(1420px)}}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}@keyframes breathe{0%,100%{opacity:.10}50%{opacity:.24}}.sweep{animation:sweep 8s linear infinite}.intro{animation:appear 1.1s ease-out both}.monogram{animation:breathe 7s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.sweep{display:none}.intro,.monogram{animation:none}}</style></defs>
 <g clip-path="url(#edge)">
 <rect width="1200" height="340" fill="#0b1424"/>
 <path d="M820 0H1200V340H730Z" fill="#10263a"/>
@@ -12,13 +12,13 @@
 <text x="63" y="34" fill="#c5d7e5" font-size="12" letter-spacing="3" class="mono">HPR WORKS</text>
 <text x="1158" y="34" text-anchor="end" fill="#90b2c5" font-size="11" letter-spacing="2" class="mono">WEB / MOBILE / DATA</text>
 <text x="39" y="133" font-size="61" font-weight="750" letter-spacing="-2" fill="#f1f6fa">Habibi Putra</text>
-<text x="38" y="203" font-size="70" font-weight="750" letter-spacing="-3" fill="#68e0ed">Rizqullah.</text>
+<text class="intro" x="38" y="203" font-size="70" font-weight="750" letter-spacing="-3" fill="#68e0ed">Rizqullah.</text>
 <text x="44" y="244" font-size="16" fill="#a9bdce">Informatics student at Universitas Andalas</text>
 <path d="M44 281H710" stroke="#294052"/>
 <text x="44" y="309" font-size="10" letter-spacing="2" class="mono" fill="#829db1">PADANG, INDONESIA</text>
 <text x="710" y="309" text-anchor="end" font-size="10" letter-spacing="2" class="mono" fill="#829db1">@HABIBIPUTRAR</text>
-<text x="897" y="218" font-size="150" font-weight="800" letter-spacing="-14" fill="#8fdded" opacity=".13">hpr</text>
+<text class="monogram" x="897" y="218" font-size="150" font-weight="800" letter-spacing="-14" fill="#8fdded" opacity=".13">hpr</text>
 <path d="M915 263H1147" stroke="#477185"/>
 <text x="917" y="287" font-size="11" class="mono" letter-spacing="1.5" fill="#b2d3df">CODE. ANALYZE. BUILD.</text>
 <rect y="337" width="1200" height="3" fill="#68e0ed"/>
-</g></svg>
+</g><g clip-path="url(#edge)"><rect class="sweep" x="0" y="337" width="180" height="3" rx="1.5" fill="#efffff"/></g></svg>
