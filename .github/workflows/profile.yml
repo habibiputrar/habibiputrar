@@ -2,8 +2,13 @@ name: Refresh public profile data
 
 on:
   schedule:
-    - cron: '23 1 * * *'
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/update_profile.py
+      - .github/workflows/profile.yml
 
 permissions:
   contents: write
