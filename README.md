@@ -1,4 +1,4 @@
-<img src="./assets/banner.svg?v=3" width="100%" alt="Habibi Putra Rizqullah · HPR Works · Web, Mobile, Data">
+<img src="./assets/banner.svg?v=4" width="100%" alt="Habibi Putra Rizqullah · HPR Works · Web, Mobile, Data">
 
 <p>
   <a href="https://hxputra.ifportofolio.com"><b>Portfolio ↗</b></a> &nbsp; / &nbsp;
@@ -76,6 +76,14 @@ I also work with TensorFlow, pandas, scikit-learn, Streamlit, Firebase, SQLite, 
 
 **GDG on Campus ITB Hackathon 2026 · Semifinalist**  
 With **Pichai Worshippers**, I worked on **TutorKita**, a calculus tutoring copilot concept for the *Smarter Campus and Learning* theme.
+
+## GitHub activity
+
+<a href="https://github.com/habibiputrar?tab=repositories"><img src="https://raw.githubusercontent.com/habibiputrar/habibiputrar/generated/github-stats.svg?v=4" width="100%" alt="GitHub repository and contribution statistics"></a>
+
+<a href="https://github.com/habibiputrar#year-list-container"><img src="https://raw.githubusercontent.com/habibiputrar/habibiputrar/generated/contributions.svg?v=4" width="100%" alt="Animated GitHub contribution calendar"></a>
+
+<sub>Synced from GitHub on a 15-minute schedule. The latest update time appears on each graphic. GitHub processing, workflow queues, and image caching may delay visible changes.</sub>
 
 ---
 
