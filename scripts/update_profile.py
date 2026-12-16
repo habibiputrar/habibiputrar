@@ -87,9 +87,9 @@ def render_stats(public_repos, days, updated):
     active = sum(day["count"] > 0 for day in days)
     body = '<text x="36" y="40" class="mono" fill="#87a8c6" font-size="11">GITHUB / PUBLIC ACTIVITY</text>'
     for index, (value, label, detail) in enumerate([
-        (public_repos, "Repository publik", "Project dan catatan belajar"),
-        (total, "Kontribusi di kalender", "Sesuai kalender publik GitHub"),
-        (active, "Hari aktif", "Hari dengan kontribusi di kalender"),
+        (public_repos, "Public repositories", "Projects and learning notes"),
+        (total, "Calendar contributions", "From the public GitHub calendar"),
+        (active, "Active days", "Days with recorded contributions"),
     ]):
         x = 36 + index * 394
         if index:
@@ -98,18 +98,18 @@ def render_stats(public_repos, days, updated):
         body += f'<text x="{x}" y="148" font-size="17" font-weight="600" fill="#e0ecf9">{label}</text>'
         body += f'<text x="{x}" y="175" font-size="12" fill="#819bb8">{detail}</text>'
     body += f'<text x="36" y="220" font-size="10" class="mono" fill="#6988a6">UPDATED {updated} / UTC</text>'
-    return svg_document("Statistik GitHub Habibi Putra Rizqullah", f"{public_repos} public repositories, {total} visible contributions, {active} active calendar days. Updated {updated} UTC.", body, 244)
+    return svg_document("GitHub statistics for Habibi Putra Rizqullah", f"{public_repos} public repositories, {total} visible contributions, {active} active calendar days. Updated {updated} UTC.", body, 244)
 
 
 def render_calendar(days, updated):
     first = dt.date.fromisoformat(days[0]["date"])
     first -= dt.timedelta(days=(first.weekday() + 1) % 7)
     colors = ["#13243a", "#1a4864", "#24759a", "#42acc5", "#98e8df"]
-    body = '<text x="36" y="42" font-size="22" font-weight="650" fill="#e0ecf9">Kontribusi GitHub</text>'
-    body += '<text x="36" y="67" font-size="12" fill="#819bb8">Aktivitas publik selama setahun terakhir</text>'
+    body = '<text x="36" y="42" font-size="22" font-weight="650" fill="#e0ecf9">GitHub Contributions</text>'
+    body += '<text x="36" y="67" font-size="12" fill="#819bb8">Public activity over the past year</text>'
     previous_month = None
     month_labels = {}
-    months = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"]
+    months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
     for day in days:
         date = dt.date.fromisoformat(day["date"])
         week = (date - first).days // 7
@@ -125,7 +125,7 @@ def render_calendar(days, updated):
     body += f'<text x="36" y="292" font-size="10" class="mono" fill="#6988a6">PUBLIC CALENDAR / UPDATED {updated} UTC</text>'
     for index, color in enumerate(colors):
         body += f'<rect x="{1050 + index * 22}" y="277" width="16" height="16" rx="3" fill="{color}"/>'
-    return svg_document("Kalender kontribusi publik habibiputrar", "Colors and counts follow the public GitHub contribution calendar. The moving arrow is decorative and does not change contribution data.", body, 318)
+    return svg_document("Public contribution calendar for habibiputrar", "Colors and counts follow the public GitHub contribution calendar. The moving arrow is decorative and does not change contribution data.", body, 318)
 
 
 def main():
