@@ -1,34 +1,82 @@
-# Habibi Putra Rizqullah
+<img src="./assets/banner.svg?v=3" width="100%" alt="Habibi Putra Rizqullah · HPR Works · Web, Mobile, Data">
 
-Informatics student at **Universitas Andalas**, based in Padang, Indonesia.
+<p>
+  <a href="https://hxputra.ifportofolio.com"><b>Portfolio ↗</b></a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/habibi-putra-r-41941031b/">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="https://hxputra.ifportofolio.com/blog">Writing</a> &nbsp; / &nbsp;
+  <a href="https://www.instagram.com/hxpverse/">Instagram</a>
+</p>
 
-I work on web and Flutter applications, data analysis, and machine learning experiments. Most of the repositories here started as coursework or small projects I wanted to build. I keep development notes on [HPR Works](https://hxputra.ifportofolio.com).
+### Hi, I'm Habibi.
 
-[Portfolio](https://hxputra.ifportofolio.com) · [LinkedIn](https://www.linkedin.com/in/habibi-putra-r-41941031b/) · [Writing](https://hxputra.ifportofolio.com/blog) · [Instagram](https://www.instagram.com/hxpverse/)
+I study Informatics at **Universitas Andalas** and build web applications, Flutter apps, and data projects. This is where I keep the code, experiments, and coursework behind them. My project notes live at [HPR Works](https://hxputra.ifportofolio.com).
 
-## Projects
+<br>
+
+## Selected work
+
+<sub>01 / DATA VISUALIZATION</sub>
 
 ### [SARANAH Insights](https://github.com/habibiputrar/saranah-insights)
-A restaurant dashboard for reviewing sales, orders, and operational indicators. Built with Python, Streamlit, pandas, and Plotly using a simulated dataset.
 
-### [ResepKu](https://github.com/habibiputrar/2411531001_KelasA_AppMob_ResepKu)
-A Flutter recipe app with REST API integration, saved favorites, personal notes, and Firebase authentication. SQLite handles local storage.
+A restaurant dashboard for exploring sales, orders, and operational indicators across simulated branches.
 
-[Android release](https://github.com/habibiputrar/2411531001_KelasA_AppMob_ResepKu/releases/tag/praktikum-10-v1.0.0)
+<a href="https://github.com/habibiputrar/saranah-insights"><img src="https://raw.githubusercontent.com/habibiputrar/saranah-insights/main/docs/desain/preview/mockup_01_Ringkasan.png" width="100%" alt="SARANAH Insights dashboard design preview"></a>
 
-### [Credit Default Risk Prediction](https://github.com/habibiputrar/DL-Prediksi-Resiko-Kredit)
-A classification study comparing deep neural networks, Dropout regularization, and XGBoost. The repository contains the notebooks and experiment results.
+<sub>Dashboard design preview · Simulated restaurant data</sub>
 
-### [FESTIKA UNAND](https://github.com/habibiputrar/Festika)
-A Next.js competition and registration prototype covering participant, organizer, and administrator workflows. The [demo](https://festikademo.netlify.app/) uses sample data.
+**Python · Streamlit · pandas · Plotly**  
+[Source code ↗](https://github.com/habibiputrar/saranah-insights) · [Live dashboard ↗](https://saranah-insights.streamlit.app/)
 
-## Tools I Use
+<br>
 
-**Data:** Python, pandas, scikit-learn, TensorFlow, PyTorch, Streamlit  
-**Web:** TypeScript, React, Next.js, PHP, Laravel  
-**Mobile:** Flutter, Dart, Firebase, SQLite  
-**Version control:** Git and GitHub
+<table>
+<tr>
+<td width="55%" valign="top">
+<sub>02 / MOBILE DEVELOPMENT</sub>
+<h3><a href="https://github.com/habibiputrar/2411531001_KelasA_AppMob_ResepKu">ResepKu</a></h3>
+<img align="right" src="https://raw.githubusercontent.com/habibiputrar/2411531001_KelasA_AppMob_ResepKu/HEAD/assets/icon/icon.png" width="64" alt="ResepKu app icon">
+<p>A Flutter recipe app with REST API integration, saved favorites, personal notes, and Firebase authentication.</p>
+<p><b>Flutter · Dart · SQLite · Firebase</b></p>
+<a href="https://github.com/habibiputrar/2411531001_KelasA_AppMob_ResepKu">Code ↗</a> &nbsp; <a href="https://github.com/habibiputrar/2411531001_KelasA_AppMob_ResepKu/releases/tag/praktikum-10-v1.0.0">Android APK ↗</a>
+</td>
+<td width="45%" valign="top">
+<sub>03 / MACHINE LEARNING</sub>
+<h3><a href="https://github.com/habibiputrar/DL-Prediksi-Resiko-Kredit">Credit Default Risk</a></h3>
+<p>A classification study comparing deep neural networks, Dropout regularization, and XGBoost, with notebooks and experiment results.</p>
+<p><b>TensorFlow · scikit-learn · XGBoost</b></p>
+<a href="https://github.com/habibiputrar/DL-Prediksi-Resiko-Kredit">Notebooks &amp; results ↗</a>
+</td>
+</tr>
+</table>
 
-## Beyond Coursework
+<sub>04 / WEB DEVELOPMENT</sub>
 
-Semifinalist at the **GDG on Campus ITB Hackathon 2026** with **Pichai Worshippers**. Our proposal, **TutorKita**, explored a calculus tutoring copilot for the *Smarter Campus and Learning* theme.
+**[FESTIKA UNAND ↗](https://github.com/habibiputrar/Festika)**  
+A Next.js competition and registration prototype with participant, organizer, and admin workflows. [Try the demo](https://festikademo.netlify.app/) with sample data.
+
+<br>
+
+## Toolkit
+
+<p>
+<img src="./assets/badges/python.svg" alt="Python" height="27">
+<img src="./assets/badges/typescript.svg" alt="TypeScript" height="27">
+<img src="./assets/badges/react.svg" alt="React" height="27">
+<img src="./assets/badges/nextjs.svg" alt="Next.js" height="27">
+<img src="./assets/badges/flutter.svg" alt="Flutter" height="27">
+<img src="./assets/badges/pytorch.svg" alt="PyTorch" height="27">
+</p>
+
+I also work with TensorFlow, pandas, scikit-learn, Streamlit, Firebase, SQLite, PHP, Laravel, and Git.
+
+<br>
+
+## Beyond the code
+
+**GDG on Campus ITB Hackathon 2026 · Semifinalist**  
+With **Pichai Worshippers**, I worked on **TutorKita**, a calculus tutoring copilot concept for the *Smarter Campus and Learning* theme.
+
+---
+
+<sub>Padang, Indonesia · <a href="https://hxputra.ifportofolio.com">More projects and development notes at HPR Works ↗</a></sub>
